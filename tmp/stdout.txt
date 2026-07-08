@@ -1,0 +1,8 @@
+ Volume in drive D is WD Blue 1TB
+ Volume Serial Number is AC23-D1D1
+
+ Directory of D:\run_server\venv\Scripts
+
+21/08/2025  11:38 PM           274,712 python.exe
+               1 File(s)        274,712 bytes
+               0 Dir(s)  396,647,206,912 bytes free
