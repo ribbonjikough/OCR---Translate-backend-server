@@ -1,8 +1,9 @@
 # run_server OCR + Translator
-## Preview taken completely from extension in Mozilla Firefox
+## Last modified on 28/8/2024 
+### This repository acts as an archive for future reference or just in case situation
 
-[Preview of OCR + Translate
-OCR + Translate](https://addons.mozilla.org/en-US/firefox/addon/ocr_extension/)
+## Preview taken completely from extension in Mozilla Firefox
+[Preview of OCR + Translate](https://addons.mozilla.org/en-US/firefox/addon/ocr_extension/)  
 
 ### What is this?
 A browser extension for running in-place translation of images in an active tab.
@@ -41,5 +42,3 @@ Use the page action (icon in the URL box) to activate the extension on a page
 
 [ocr_translate by Crivella](https://github.com/Crivella/ocr_translate)
 
-## Last modified on 28/8/2024 
-### This repository acts as an archive for future reference or just in case situation
